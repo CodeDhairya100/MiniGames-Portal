@@ -3,12 +3,12 @@ const games = [
   {
     name: "Rock Paper Scissor",
     desc: "Single player game where you play rock-paper-scissor with the computer.",
-    link: "RockPaperScissors-Game/rockpaper.html"
+    link: "RockPaperScissors-Game/rock-paper.html"
   },
   {
     name: "Tic-Tac-Toe",
     desc: "Duo-player tic-tac-toe game you can enjoy with your friends.",
-    link: "Tic-Tac-Toe-Game/tictactoe.html"
+    link: "Tic-Tac-Toe-Game/tic-tac-toe.html"
   }
 ];
 

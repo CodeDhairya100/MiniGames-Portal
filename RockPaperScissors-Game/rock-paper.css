@@ -1,0 +1,102 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: rgb(32, 32, 32);
+}
+
+h1{
+    background-color: rgb(12, 111, 106);
+    color: white;
+    text-align: center;
+    height: 5rem;
+    line-height: 5rem;
+}
+
+h1:hover{
+    transition: 1s;
+    background-color: rgb(0, 0, 0);
+    color: rgb(236, 252, 131);
+}
+
+.choice{
+    box-shadow:  0 0 1rem rgba(0, 0, 0, 0.5);
+    border-radius: 50%;
+    height: 160px;
+    width: 160px;
+    margin-right: 10px;
+    margin-left: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.choice:hover{
+    box-shadow:  0 0 5rem rgba(181, 181, 181, 0.5);
+    transition: 0.2s;
+    opacity: 0.8;
+    background-color: rgb(121, 126, 126);
+    cursor: pointer;
+}
+.choice:active{
+    transition: 0s;
+    opacity: 1;
+}
+
+img{
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+
+.choices{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 3rem;
+    margin-bottom: 40px;
+}
+
+.score-board{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.8rem;
+    gap: 4rem;
+    line-height: 3rem;
+    margin-left: 0.9rem;
+    color: rgb(201, 201, 201);
+}
+
+#user-score{
+    font-size: 4rem; 
+    color: rgb(237, 248, 112);
+} 
+#comp-score{
+   font-size: 4rem;
+   color: rgb(237, 248, 112);
+}
+
+.msg-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#msg{
+    box-shadow:  0 0 1rem rgba(0, 0, 0, 0.5);
+    margin-bottom: 3rem;
+    margin-top: 2rem;
+    background-color: rgb(133, 133, 133);
+    color: black;
+    font-size: 2rem;
+    display: inline;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    border-radius: 1rem;
+}

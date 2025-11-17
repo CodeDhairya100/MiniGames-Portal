@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    font-size: 1.5rem;
+    padding-top: 3rem;
+    background-color: rgb(44, 44, 44);
+    text-align: center;
+}
+
+.container{
+    height: 70vh;
+    display:flex ;
+    justify-content: center;
+    align-items: center;
+}
+
+.game{
+    height: 60vmin;
+    width: 60vmin;
+    display:flex ;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+}
+
+.box{
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 0.8rem;
+    border-width: 3px;
+    background-color: rgb(6, 6, 6);
+    box-shadow: 0 0 1rem rgba(0, 0, 0, 0.5);
+    font-size: 8vmin;
+    color: rgb(0, 0, 0);
+}
+#reset-btn{
+    padding: 1rem;
+    font-size: 1.4rem;
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    border-radius: 5px;
+    border: none;
+    
+}
+#reset-btn:hover{
+    box-shadow: 0 0 1rem rgba(35, 248, 255, 0.9);
+    background-color: rgb(153, 255, 255);
+    transition: ease-in 0.2s;
+}
+#new-btn{
+    padding: 1rem;
+    font-size: 1.25rem;
+    background-color: black;
+    color: white;
+    border-radius: 3rem;
+    border: none;
+}
+#msg{
+    color:rgb(249, 206, 65) ;
+    font-size: 5vmin;
+}
+
+.msg-container{
+    height: 110vmin;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 4rem;
+}
+
+.hide{
+display: none;
+}
+
+.x-color {
+    color: rgb(0, 191, 188); /* blue, change as you like */
+}
+
+
+/*===========GLOW===========*/
+
+/* Glow for O (keeps your original color) */
+.o-glow {
+    color: rgb(255, 255, 255);
+    text-shadow: 0 0 10px rgba(255, 40, 40, 0.9),
+                 0 0 20px rgba(255, 40, 40, 0.7),
+                 0 0 30px rgba(255, 40, 40, 0.5);
+}
+
+/* Glow for X (choose your color) */
+.x-glow {
+    color: rgb(255, 255, 255);
+    text-shadow: 0 0 10px rgba(80, 255, 249, 0.9),
+                 0 0 20px rgba(80, 252, 255, 0.7),
+                 0 0 30px rgba(80, 252, 255, 0.5);
+}

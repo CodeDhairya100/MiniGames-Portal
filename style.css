@@ -1,0 +1,164 @@
+/* ===== Base ===== */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  text-align: center;
+  padding: 40px 20px;
+  font-size: 2.5rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.highlightedWord {
+  color: inherit; /* theme handles it */
+}
+
+/* ===== Grid ===== */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  padding: 30px;
+}
+
+/* ===== Card ===== */
+.card {
+  padding: 20px;
+  border-radius: 14px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card h3 {
+  margin: 0 0 10px;
+  font-size: 1.3rem;
+}
+
+.card p {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+/* ===== Theme Toggle Button ===== */
+.theme-btn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 30px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.theme-btn:hover {
+  transform: translateY(-3px);
+}
+
+/* ===== Light Theme ===== */
+body.light {
+  background: #f4f4f4;
+  color: #111;
+}
+
+body.light header {
+  background: #ffffffd9;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+body.light .card {
+  background: #ffffff;
+  color: #222;
+  border: 1px solid #e7e7e7;
+  box-shadow: 0 0 10px rgba(0,0,0,0.08);
+}
+
+body.light .card:hover {
+  box-shadow: 0 0 20px rgba(0,0,0,0.15);
+}
+
+body.light .card a {
+  background: #99ffff;
+  color: #000;
+}
+
+body.light .card a:hover {
+  background: #00fbff;
+}
+
+body.light .highlightedWord {
+  color: #01a9f1;
+}
+
+body.light .theme-btn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 30px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s ease;
+  color: #ffffff;
+  background-color: #000;
+}
+
+body.light .theme-btn:hover {
+  transform: translateY(-3px);
+}
+
+
+/* ===== Dark Theme ===== */
+body.dark {
+  background: #080808;
+  color: #fff;
+}
+
+body.dark header {
+  background: #1919196e;
+}
+
+body.dark .card {
+  background: #1a1a1a;
+  color: #fff;
+  border: none;
+  box-shadow: 0 0 10px rgba(255,255,255,0.05);
+}
+
+body.dark .card:hover {
+  box-shadow: 0 0 20px rgba(255,255,255,0.35);
+}
+
+body.dark .card a {
+  background: #fffb7b;
+  color: #000;
+}
+
+body.dark .card a:hover {
+  background: #e6b800;
+}
+
+body.dark .highlightedWord {
+  color: #ffd52c;
+}
+
